@@ -1,7 +1,7 @@
 
   # EduLink
 
-  This is a code bundle for EduLink. The original project is available at https://www.figma.com/design/Y9tpEbVLhCRfMRL2Bm3rBe/EduLink.
+  This is a code bundle for EduLink. The original project is available at https://www.figma.com/make/frNcFFPR78xnMozuXB7OQn/EduLink-New?t=m7j4GOwI0Lelj3yU-20&fullscreen=1.
 
   ## Running the code
 
